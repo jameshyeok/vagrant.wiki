@@ -1,5 +1,4 @@
 # vagrant로 개발환경 구축하기
-###### 임준혁 edit this page on 22 september 2017
 ## 개요
 * vagrant를 활용한 개발환경 구축
 * 다음과 같은 환경에서 수행되었습니다.
