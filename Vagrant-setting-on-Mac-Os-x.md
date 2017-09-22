@@ -47,9 +47,9 @@
 ## 6. git 설정
 **ssh key 생성**
 1. ssh key를 생성 합니다.
-<pre><code>ssh-keygen -t rsa</code></pre>
+<pre><code>$ ssh-keygen -t rsa</code></pre>
 2. ~/.ssh/id_rsa.pub 파일의 내용을 복사합니다.
-<pre><code>cat id_rsa.pub</code></pre>
+<pre><code>$ cat id_rsa.pub</code></pre>
 3. 복사한 내용을 Github에 등록합니다.
   1. settings -> SSH Keys -> Add SSH Key
   2. Title 입력 -> Key에 복사한 키를 입력 -> Add key
@@ -58,8 +58,8 @@
 * 아래와 같이 이름과 이메일을 설정합니다.
 <pre>
 <code>
-git config --global user.name "이름"
-git config --global user.email "이메일"
+$ git config --global user.name "이름"
+$ git config --global user.email "이메일"
 </code>
 </pre>
 - - - 
