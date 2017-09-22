@@ -81,6 +81,8 @@ $ rm -rf ~/.vagrant.d (여기에 다운 받은 이미지와 meta 파일이 저�
 </code>
 </pre>
 # 참조
+* vagrant 공식 홈페이지
+  * https://www.vagrantup.com/intro/getting-started/index.html
 * vagrant관련 slideshare
   * https://www.slideshare.net/kthcorp/h3-2012-vagrant
   * https://www.slideshare.net/arawnkr/vagrant-chef
